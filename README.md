@@ -1,6 +1,6 @@
 # ULTRON Khipu AI — Análisis Reproducible y Visor 3D del Corpus Quipu (OKR 2.1.0)
 
-Proyecto desarrollado para la **Hackatón Global del Quipu 2026** (*Descifrando el Quipu con la Inteligencia Artificial*, Cusco). Combina auditoría computacional reproducible sobre los **619 quipus** del **Open Khipu Repository (OKR 2.1.0, licencia MIT)**, reconstrucción holográfica **3D interactiva**, validación estadística por permutaciones en vivo, cerebro cognitivo con memoria persistente y síntesis de voz neuronal sincronizada con **Web Audio API (`AnalyserNode`)**.
+Proyecto desarrollado para la **Hackatón Global del Quipu 2026** (*Descifrando el Quipu con la Inteligencia Artificial*, Cusco). Combina auditoría computacional reproducible sobre los **619 quipus** del **Open Khipu Repository (OKR 2.1.0, licencia MIT)**, reconstrucción holográfica **3D interactiva**, validación estadística por permutaciones en vivo, cerebro cognitivo con memoria persistente y síntesis de voz neuronal.
 
 ---
 
@@ -68,15 +68,10 @@ Requisitos: **Node.js 20+** (cero `npm install`, cero dependencias pesadas, mín
 node validar_corpus.js
 ```
 
-### B. Ejecutar el asistente interactivo 3D (OpenRouter `:free` + Fish Audio `s2.1-pro-free`)
+### B. Ejecutar el asistente interactivo 3D 
 1. Copia `.env.example` a `.env` y coloca tus claves:
    ```env
-   FISH_API_KEY=TU_CLAVE_FISH_AUDIO
-   FISH_VOICE_ID=a728b3e3bda3425799f0555792b463ff
-   FISH_MODEL=s2.1-pro-free
    OPENROUTER_API_KEY=TU_CLAVE_OPENROUTER
-   OPENROUTER_MODEL=openrouter/free
-   PORT=8765
    ```
 2. En Windows haz doble clic en **`Iniciar_Ultron_Con_Microfono.bat`** (o ejecuta `node server.js` y abre `http://localhost:8765`).
 
