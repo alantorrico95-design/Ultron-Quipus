@@ -69,11 +69,7 @@ node validar_corpus.js
 ```
 
 ### B. Ejecutar el asistente interactivo 3D 
-1. Copia `.env.example` a `.env` y coloca tus claves:
-   ```env
-   OPENROUTER_API_KEY=TU_CLAVE_OPENROUTER
-   ```
-2. En Windows haz doble clic en **`Iniciar_Ultron_Con_Microfono.bat`** (o ejecuta `node server.js` y abre `http://localhost:8765`).
+1. En Windows haz doble clic en **`Iniciar_Ultron_Con_Microfono.bat`** (o ejecuta `node server.js` y abre `http://localhost:8765`).
 
 > **Seguridad**: `.env` y `ultron_memory.json` están excluidos en `.gitignore` y bloqueados con HTTP `403` en `server.js`. Todos los modelos de pago están bloqueados desde el código.
 
