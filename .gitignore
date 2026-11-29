@@ -1,0 +1,21 @@
+# Secretos y claves API (NUNCA subir al repositorio)
+.env
+.env.local
+.env.*.local
+!.env.example
+ultron_memory.json
+
+# Copias de seguridad y borradores excluidos
+backups/
+Quipus_Narrativa_Antropologica.xlsx
+
+# Archivos temporales y audio generado
+*.mp3
+*.wav
+*.ogg
+*.log
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

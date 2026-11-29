@@ -1,0 +1,817 @@
+{
+  "schema_version": "1.1",
+  "document_title": "Documento Maestro Consolidado de Conocimiento Científico — Proyecto ULTRÓN (v1.1)",
+  "compiled_date": "2026-11-28",
+  "policy": {
+    "strict_license_separation": true,
+    "restricted_excluded_from_rag_index": true,
+    "epistemic_levels": [
+      "resultado_observado",
+      "interpretacion_autores",
+      "hipotesis_no_verificada"
+    ]
+  },
+  "categories": [
+    { "num": 1, "code": "01", "title": "Historia de los quipus" },
+    { "num": 2, "code": "02", "title": "Cultura Wari e Inca" },
+    { "num": 3, "code": "03", "title": "Anatomía y estructura" },
+    { "num": 4, "code": "04", "title": "Tipos de nudos" },
+    { "num": 5, "code": "05", "title": "Sistema matemático decimal" },
+    { "num": 6, "code": "06", "title": "Colores y patrones cromáticos" },
+    { "num": 7, "code": "07", "title": "Fibras y materiales" },
+    { "num": 8, "code": "08", "title": "Torsiones y anclajes" },
+    { "num": 9, "code": "09", "title": "Jerarquías y agrupaciones" },
+    { "num": 10, "code": "10", "title": "Investigadores científicos" },
+    { "num": 11, "code": "11", "title": "Descubrimientos comprobados" },
+    { "num": 12, "code": "12", "title": "Documentos históricos coloniales" },
+    { "num": 13, "code": "13", "title": "Quipu de Huánuco" },
+    { "num": 14, "code": "14", "title": "Quipus de Puruchuco" },
+    { "num": 15, "code": "15", "title": "Quipus de Incahuasi" },
+    { "num": 16, "code": "16", "title": "Quipus del Valle del Santa" },
+    { "num": 17, "code": "17", "title": "Quipus de Collata" },
+    { "num": 18, "code": "18", "title": "Yupana y matemática andina" },
+    { "num": 19, "code": "19", "title": "Hipótesis de desciframiento" },
+    { "num": 20, "code": "20", "title": "Bases de datos arqueológicas" },
+    { "num": 21, "code": "21", "title": "Métodos de investigación científica" },
+    { "num": 22, "code": "22", "title": "Estudios recientes de 2025 y 2026" },
+    { "num": 23, "code": "23", "title": "Contradicciones y preguntas sin resolver" },
+    { "num": 24, "code": "24", "title": "Referencias bibliográficas" },
+    { "num": 25, "code": "25", "title": "Licencias y restricciones de uso" }
+  ],
+  "authorized_chunks": [
+    {
+      "id": "C01-01",
+      "category_num": 1,
+      "category_title": "Historia de los quipus",
+      "title": "Definición y trayectoria histórica general de los quipus andinos",
+      "license_status": "authorized",
+      "license_type": "Síntesis científica original con citación",
+      "verification_status": "Directa / Índice público",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores"],
+      "authors": ["Leslie Leland Locke", "William J. Conklin", "Gary Urton", "John V. Murra", "Frank Salomon"],
+      "years": ["1912", "1982", "1983", "2004", "2014"],
+      "sources": [
+        "Locke (1912), American Anthropologist",
+        "Conklin (1982), Annals of the NYAS 385:261-281",
+        "Murra (1983), Revista Chungará Nº 10:77-94",
+        "Urton (2014), Antiquity 88(339):205-221",
+        "Salomon (2004), The Cord Keepers"
+      ],
+      "dois_urls": [
+        "https://doi.org/10.1111/j.1749-6632.1982.tb22944.x",
+        "https://www.chungara.cl/Vols/1983/Vol10/La_mit%27a_al_Tawaitinsuyu.pdf",
+        "https://doi.org/10.1017/S0003598X00050316"
+      ],
+      "keywords": ["que es un quipu", "khipu", "definicion", "historia", "origen", "horizonte medio", "horizonte tardio", "colonial", "andino", "cuerdas anudadas"],
+      "observed_facts": "Un quipu (o khipu) es un dispositivo andino tridimensional de registro e información confeccionado mediante cuerdas de fibra (algodón o camélido) y nudos, cuya evidencia arqueológica más antigua documentada corresponde al Horizonte Medio (c. 600–1000 d.C., cultura Wari). Durante el Horizonte Tardío (c. 1400–1532 d.C.), el Estado inca empleó quipus decimales para administración, censos, depósitos y control laboral (mit'a). Tras 1532 continuaron usándose en visitas, litigios, tambos y confesiones coloniales, y sobrevivieron hasta los siglos XX–XXI en comunidades como Tupicocha, Rapaz, San Juan de Collata y la Isla del Sol.",
+      "author_interpretations": "Los especialistas coinciden en que los quipus constituyeron la principal tecnología de registro contable y administrativo del Tahuantinsuyo y un soporte de memoria social de larga duración.",
+      "unverified_hypotheses": "No existe consenso comprobado sobre si los quipus incas codificaban lenguaje hablado de manera fonética o logosilábica generalizada."
+    },
+    {
+      "id": "C01-02",
+      "category_num": 1,
+      "category_title": "Historia de los quipus",
+      "title": "Participación de personas comuneras en la manufactura de quipus incas (KH0631)",
+      "license_status": "authorized",
+      "license_type": "Metadatos y síntesis científica no comercial con atribución (CC BY-NC en fuente)",
+      "verification_status": "Índice público",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores", "hipotesis_no_verificada"],
+      "authors": ["Sabine Hyland", "Kit Lee", "Hannah Koon", "Sanna Laukkanen", "Luke Spindler"],
+      "years": ["2025"],
+      "sources": ["Hyland et al. (2025), Science Advances 11(33), eadv1950 (PMC12346260)"],
+      "dois_urls": ["https://doi.org/10.1126/sciadv.adv1950", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12346260/"],
+      "keywords": ["KH0631", "cabello humano", "isotopos", "comuneros", "khipukamayuq", "elite", "1498", "Science Advances", "2025"],
+      "observed_facts": "En el quipu inca KH0631 (datado por radiocarbono hacia ~1498 d.C.), la cuerda principal de 104 cm está trenzada con cabello humano cuyos análisis de isótopos estables (C, N, S) muestran un perfil dietético rico en tubérculos y vegetales y bajo en carne y maíz.",
+      "author_interpretations": "Los autores interpretan que la persona donante del cabello tenía estatus comunero de bajo rango y participó en la elaboración del quipu, matizando el relato colonial de monopolio exclusivo masculino de élite.",
+      "unverified_hypotheses": "Aún no está verificado qué porcentaje del corpus imperial fue producido por comuneros o mujeres, al tratarse de un único ejemplar analizado isotópicamente."
+    },
+    {
+      "id": "C02-01",
+      "category_num": 2,
+      "category_title": "Cultura Wari e Inca",
+      "title": "Diferencias estructurales y técnicas entre los quipus Wari y los quipus incas",
+      "license_status": "authorized",
+      "license_type": "Síntesis científica original con citación",
+      "verification_status": "Directa / Índice público",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores", "hipotesis_no_verificada"],
+      "authors": ["William J. Conklin", "Gary Urton", "Jeffrey Splitstoser", "Lucrezia Milillo"],
+      "years": ["1982", "2014", "2023"],
+      "sources": [
+        "Conklin (1982), Annals of the NYAS 385:261-281",
+        "Urton (2014), Antiquity 88(339):205-221 (autor único)",
+        "Milillo et al. (2023), Heritage 6(3)"
+      ],
+      "dois_urls": [
+        "https://doi.org/10.1111/j.1749-6632.1982.tb22944.x",
+        "https://doi.org/10.1017/S0003598X00050316",
+        "https://doi.org/10.3390/heritage6030124"
+      ],
+      "keywords": ["wari", "huari", "inca", "diferencias", "cuerdas envueltas", "wrapped cords", "horizonte medio", "base 5", "quinario", "KH0339", "Splitstoser"],
+      "observed_facts": "Los quipus Wari (Horizonte Medio, c. 600–1000 d.C.) se caracterizan principalmente por cuerdas envueltas (wrapped cords) con hilos de colores contrastantes enrollados alrededor de la cuerda, técnica distinta de los quipus incas (Horizonte Tardío, c. 1400–1532 d.C.), que emplean nudos posicionales en base 10 (S, L, E), agrupaciones espaciadas, Top Cords y subsidiarias multinivel. Jeffrey Splitstoser documentó además una tradición andina anterior de varillas y cordeles envueltos. En la curaduría Ecosistema 600, ejemplares Wari como KH0339 (UR103) se excluyen de la selección analítica incaica por comparabilidad cultural.",
+      "author_interpretations": "Los quipus Wari muestran fuerte énfasis en codificación visual y categórica mediante envolturas cromáticas, mientras los incas estandarizaron una contabilidad decimal estatal a gran escala.",
+      "unverified_hypotheses": "Gary Urton (2014, autor único) observó agrupaciones de cinco nudos en ciertos ejemplares del Horizonte Medio y planteó la hipótesis de un posible sistema quinario (base 5) como antecedente que el Estado inca habría adaptado a base 10; esta transición exacta no está demostrada definitivamente."
+    },
+    {
+      "id": "C03-01",
+      "category_num": 3,
+      "category_title": "Anatomía y estructura",
+      "title": "Anatomía básica del quipu inca y esquema estructural de Open Quipu",
+      "license_status": "authorized",
+      "license_type": "Open Quipu MIT + Síntesis científica original",
+      "verification_status": "Directa",
+      "epistemic_tags": ["resultado_observado"],
+      "authors": ["Marcia Ascher", "Robert Ascher", "Open Quipu", "OKR Team"],
+      "years": ["1981", "2025", "2026"],
+      "sources": [
+        "Ascher & Ascher (1981), Code of the Quipu",
+        "Open Quipu (2026), github.com/open-quipu/quipus (commit 00f56d77)",
+        "OKR v2.1.0 (2025), Zenodo"
+      ],
+      "dois_urls": [
+        "https://github.com/open-quipu/quipus",
+        "https://doi.org/10.5281/zenodo.18025748"
+      ],
+      "keywords": ["anatomia", "estructura", "cuerda principal", "puysu", "borla", "colgante", "recorded_order", "QU0001", "KH0002", "AS001", "QU0291", "KH0304"],
+      "observed_facts": "Todo quipu inca se articula desde una cuerda principal (con extremo inicial o puysu/borla y extremo final) de la cual penden cuerdas colgantes de nivel 1 con orden secuencial (recorded_order). El esquema Open Quipu MEDIUM registra por cuerda: cord_id, quipu_id, record_index, recorded_order, total_value, value_status, color_pattern, color_status, okr_level, parent_cord_id, okr_classification, okr_group_id y group_spacing_cm. Ejemplos documentados: QU0001/KH0002 (AS001) posee 31 cuerdas (14 nivel 1, 16 nivel 2, 1 nivel 3), cuerdas 7 y 14 orientadas hacia arriba (T), cuerda 2 con valor 39 e hijas de órdenes locales 1 y 2 (valores 2 y 1) y 4 grupos con espaciados 0, 6.5, 0 y 40 cm; QU0291/KH0304 (Puruchuco) tiene primera cuerda igual a 1 y segunda sin valor disponible (no es cero).",
+      "author_interpretations": "La sintaxis física del quipu (orden, agrupación, orientación T y ramificación) organiza relaciones estructurales independientes de la magnitud numérica.",
+      "unverified_hypotheses": "No todas las convenciones locales de espaciado ni el significado de un registro de 0 cm frente a NULL en medidas históricas están completamente resueltos."
+    },
+    {
+      "id": "C04-01",
+      "category_num": 4,
+      "category_title": "Tipos de nudos",
+      "title": "Tipología de nudos S, L y E, estados de valor y anomalías",
+      "license_status": "authorized",
+      "license_type": "Locke 1912 dominio público + Open Quipu MIT + Síntesis científica",
+      "verification_status": "Directa / Índice público",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores", "hipotesis_no_verificada"],
+      "authors": ["Leslie Leland Locke", "Marcia Ascher", "Robert Ascher", "Sabine Hyland"],
+      "years": ["1912", "1923", "1981", "2024"],
+      "sources": [
+        "Locke (1912), American Anthropologist",
+        "Locke (1923), The Ancient Quipu",
+        "Hyland (2024), IX Jornadas Internacionales de Textiles Precolombinos y Amerindianos",
+        "Open Quipu (2026)"
+      ],
+      "dois_urls": ["https://doi.org/10.32873/unl.dc.zea.1617", "https://github.com/open-quipu/quipus"],
+      "keywords": ["nudos", "nudo simple", "nudo largo", "nudo en ocho", "S", "L", "E", "value_status", "anomalias", "Locke", "unidades", "decenas"],
+      "observed_facts": "La tipología numérica estándar descifrada por Leland Locke (1912, 1923) consta de tres tipos: (1) Nudo Simple (S) para potencias superiores de 10 (decenas, centenas, millares, agrupados de 1 a 9 por posición); (2) Nudo Largo (L) exclusivamente en la posición de unidades con 2 a 9 vueltas (no existe nudo largo de 1 vuelta); y (3) Nudo en Ocho (E) para el valor 1 en la posición de unidades. En Open Quipu MEDIUM, value_status distingue available, no_knots, omitted_knots e invalid_contribution.",
+      "author_interpretations": "Sabine Hyland (2024) documentó anomalías de nudos en quipus incas que exceden la tipología clásica de Locke y proponen ampliarla.",
+      "unverified_hypotheses": "El significado léxico o toponímico de secuencias anómalas de nudos en ocho (como en Puruchuco) sigue sin confirmación definitiva."
+    },
+    {
+      "id": "C05-01",
+      "category_num": 5,
+      "category_title": "Sistema matemático decimal",
+      "title": "Funcionamiento del sistema decimal posicional y descubrimientos matemáticos de los Ascher",
+      "license_status": "authorized",
+      "license_type": "Dominio público (Locke) + Síntesis científica original",
+      "verification_status": "Índice público",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores"],
+      "authors": ["Leslie Leland Locke", "Marcia Ascher", "Robert Ascher"],
+      "years": ["1912", "1923", "1978", "1981", "1997"],
+      "sources": [
+        "Locke (1912, 1923)",
+        "Ascher & Ascher (1978), Code of the Quipu: Databooks (Cornell)",
+        "Ascher & Ascher (1981, 1997), Mathematics of the Incas: Code of the Quipu"
+      ],
+      "dois_urls": ["https://courses.cit.cornell.edu/quipu/"],
+      "keywords": ["sistema decimal", "base 10", "posicional", "cero", "matematicas", "sumas de sumas", "sums of sums", "etiquetas numericas", "number labels", "fracciones", "proporciones", "Ascher"],
+      "observed_facts": "El sistema numérico de los quipus incas cuantitativos es decimal posicional en base 10: las potencias mayores (millares, centenas, decenas) se ubican en niveles verticales superiores hacia la cuerda principal mediante nudos simples (S), mientras las unidades se sitúan en la parte inferior mediante nudos largos (L, 2–9) o en ocho (E, 1). La ausencia de nudo en una posición sobre una cuerda íntegra representa el cero. En más de 200 quipus, Marcia y Robert Ascher documentaron sumas aditivas, 'sumas de sumas' jerárquicas anidadas, secuencias numéricas que no entran en sumas y relaciones proporcionales consistentes.",
+      "author_interpretations": "Los Ascher interpretaron las secuencias numéricas no sumadas como 'etiquetas numéricas' (códigos identificadores, análogos a códigos postales) y las proporciones exactas como razonamiento con fracciones sin símbolo fraccionario explícito.",
+      "unverified_hypotheses": "El significado exacto de muchos quipus no numéricos o con irregularidades posicionales sigue bajo investigación."
+    },
+    {
+      "id": "C06-01",
+      "category_num": 6,
+      "category_title": "Colores y patrones cromáticos",
+      "title": "Estándar ISCC-NBS, evidencia química del desvanecimiento y ausencia de significado universal probado",
+      "license_status": "authorized",
+      "license_type": "OKR/Open Quipu MIT + Síntesis científica original",
+      "verification_status": "Directa / Índice público",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores", "hipotesis_no_verificada"],
+      "authors": ["Marcia Ascher", "Robert Ascher", "Hugo Pereyra", "Gary Urton", "Lucrezia Milillo"],
+      "years": ["1978", "1997", "2006", "2023", "2026"],
+      "sources": [
+        "Ascher & Ascher (1978, 1997), ISCC-NBS",
+        "Milillo, Hacke, Norrehed, Degano, Gherardi & Gunnarsson (2023), Heritage 6(3)",
+        "Open Quipu / Bases (2026)"
+      ],
+      "dois_urls": [
+        "https://courses.cit.cornell.edu/quipu/",
+        "https://doi.org/10.3390/heritage6030124",
+        "https://github.com/open-quipu/quipus"
+      ],
+      "keywords": ["colores", "significado universal", "ISCC-NBS", "bandeado", "seriacion", "tintes", "desvanecimiento", "color_status", "Milillo", "cochinilla", "indigoides", "jaspeado"],
+      "observed_facts": "Los Ascher estandarizaron 63 códigos cromáticos ISCC-NBS y operadores (: jaspeado, - espiralado), ampliados con % (incrustado, Hugo Pereyra), PK (rosado, Urton) y | en Open Quipu junto con color_status (complete, partial, absent). Mediante imagen multibanda (MBI), XRF/micro-XRF y HPLC–HRMS sobre dos quipus Wari, Milillo et al. (2023) identificaron indigoides, cochinilla, tintes flavonoides y mordientes inorgánicos, revelando hilos bicolores que a simple vista parecían monocromos debido al desvanecimiento ambiental.",
+      "author_interpretations": "El color actúa como clasificador estructural (bandeado, repetición y seriación) y debe analizarse como código estructural abstracto sin imponer significados semánticos fijos.",
+      "unverified_hypotheses": "NO está demostrado un significado universal fijo de los colores en los quipus arqueológicos. Para determinarlo se requerirían fuentes coloniales emparejadas adicionales, contextos arqueológicos cerrados in situ y control químico del desvanecimiento."
+    },
+    {
+      "id": "C07-01",
+      "category_num": 7,
+      "category_title": "Fibras y materiales",
+      "title": "Fibras textiles, sesgo tafonómico de conservación y materialidad",
+      "license_status": "authorized",
+      "license_type": "Síntesis científica original con citación",
+      "verification_status": "Directa / Índice público / Aportado por el usuario",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores"],
+      "authors": ["Sabine Hyland", "Lucrezia Milillo"],
+      "years": ["2017", "2023", "2025", "2026"],
+      "sources": [
+        "Milillo et al. (2023), Heritage 6(3)",
+        "Hyland et al. (2025), Science Advances (PMC12346260)",
+        "Milillo (2026), PhD Thesis Metadata, University of St Andrews"
+      ],
+      "dois_urls": [
+        "https://doi.org/10.3390/heritage6030124",
+        "https://doi.org/10.1126/sciadv.adv1950",
+        "https://doi.org/10.17630/sta/1508"
+      ],
+      "keywords": ["fibras", "materiales", "algodon", "camelido", "alpaca", "llama", "vicuna", "cabello humano", "tafon", "costa", "sierra", "conservacion"],
+      "observed_facts": "Los quipus arqueológicos están hechos principalmente de algodón y fibra de camélido (alpaca, llama, vicuña) y ocasionalmente cabello humano (como la cuerda principal de 104 cm en KH0631). El clima hiperárido de la costa peruana preservó muchos más ejemplares que la sierra húmeda (sesgo tafonómico).",
+      "author_interpretations": "La selección de fibras, tintes y mordientes forma parte integral de la tecnología del quipu y puede portar distinciones categóricas o sociales relevantes.",
+      "unverified_hypotheses": "No existe todavía un catálogo químico-material completo de fibras y tintes sobre el conjunto del corpus OKR."
+    },
+    {
+      "id": "C08-01",
+      "category_num": 8,
+      "category_title": "Torsiones y anclajes",
+      "title": "Torsión S/Z, anclaje R/V y debate constructivo vs. informativo",
+      "license_status": "authorized",
+      "license_type": "Síntesis científica original + Informe público de curaduría",
+      "verification_status": "Directa / Índice público",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores", "hipotesis_no_verificada"],
+      "authors": ["Gary Urton", "Galen Brokaw", "Alejo Rojas Leiva"],
+      "years": ["2003", "2026"],
+      "sources": [
+        "Urton (2003), Signs of the Inka Khipu",
+        "Crítica semiótica de Galen Brokaw",
+        "Informe técnico de depuración (12 nov 2026)"
+      ],
+      "dois_urls": [],
+      "keywords": ["torsion", "S", "Z", "anclaje", "recto", "verso", "R/V", "codigo binario", "Brokaw", "constructivo", "informativo"],
+      "observed_facts": "Las cuerdas y nudos exhiben dirección física medible de hilado/torsión (S frente a Z) y tipo de anclaje sobre la cuerda principal (Recto R frente a Verso V). En la curaduría técnica de noviembre de 2026 se registró un campo derivado reversible R↔V (28,032 eventos) conservando intacto el código original attachment_okr.",
+      "author_interpretations": "Galen Brokaw y otros semióticos advierten que las elecciones físicas obligadas en la producción textil no demuestran automáticamente intención informativa, por lo que debe separarse variable constructiva de variable informativa.",
+      "unverified_hypotheses": "Tanto la hipótesis de código binario de 7 bits (Urton 2003) como la validación científica general de la reclasificación R↔V propuesta por Alejo Rojas permanecen pendientes de demostración independiente."
+    },
+    {
+      "id": "C09-01",
+      "category_num": 9,
+      "category_title": "Jerarquías y agrupaciones",
+      "title": "Agrupaciones por espaciado, Top Cords (T) y cuerdas subsidiarias",
+      "license_status": "authorized",
+      "license_type": "Open Quipu MIT + Síntesis científica original",
+      "verification_status": "Directa / Índice público",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores"],
+      "authors": ["Marcia Ascher", "Robert Ascher", "Gary Urton", "Carrie J. Brezine"],
+      "years": ["1981", "2005", "2026"],
+      "sources": [
+        "Ascher & Ascher (1981)",
+        "Urton & Brezine (2005), Science",
+        "Open Quipu / Bases (2026)"
+      ],
+      "dois_urls": ["https://doi.org/10.1126/science.1113426", "https://github.com/open-quipu/quipus"],
+      "keywords": ["jerarquia", "agrupaciones", "espaciado", "group_spacing_cm", "top cords", "cuerda superior", "subsidiarias", "parent_cord_id", "okr_level"],
+      "observed_facts": "Las cuerdas se estructuran por grupos espaciales (okr_group_id, group_spacing_cm —atributo repetido por fila que debe leerse una sola vez por grupo—), cuerdas colgantes de nivel 1, cuerdas superiores orientadas hacia arriba (clasificación T / Top Cords) y cuerdas subsidiarias (okr_level >= 2, vinculadas mediante parent_cord_id). No debe confundirse el ordinal (recorded_order) con la distancia física ni sumar indiscriminadamente cuerdas de todos los niveles.",
+      "author_interpretations": "Las Top Cords suelen consolidar totales de grupo mientras las subsidiarias registran desgloses, ajustes o subcategorías vinculadas a su cuerda madre.",
+      "unverified_hypotheses": "No existe una regla única comprobada para todas las subsidiarias del corpus (en algunos casos suman, en otros restan o desglosan categorías aparte)."
+    },
+    {
+      "id": "C10-01",
+      "category_num": 10,
+      "category_title": "Investigadores científicos",
+      "title": "Marcia y Robert Ascher: aportes fundacionales a la etnomatemática del quipu",
+      "license_status": "authorized",
+      "license_type": "Síntesis científica original con citación",
+      "verification_status": "Índice público",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores"],
+      "authors": ["Marcia Ascher", "Robert Ascher"],
+      "years": ["1978", "1981", "1997"],
+      "sources": [
+        "Ascher & Ascher (1978), Code of the Quipu: Databooks (Cornell)",
+        "Ascher & Ascher (1981), Code of the Quipu: A Study in Media, Mathematics, and Culture",
+        "Ascher & Ascher (1997), Mathematics of the Incas: Code of the Quipu (Dover)"
+      ],
+      "dois_urls": ["https://courses.cit.cornell.edu/quipu/"],
+      "keywords": ["Marcia Ascher", "Robert Ascher", "quienes fueron", "Cornell", "databooks", "ISCC-NBS", "Code of the Quipu", "Mathematics of the Incas", "etnomatematica"],
+      "observed_facts": "Marcia Ascher (matemática) y Robert Ascher (antropólogo) de Cornell University fueron pioneros del análisis matemático y estructural sistemático de los quipus. Catalogaron detalladamente más de 200 quipus de museos internacionales en los Ascher Databooks (1978), introdujeron el estándar objetivo de color ISCC-NBS (63 códigos) y demostraron sumas aditivas y 'sumas de sumas' jerárquicas.",
+      "author_interpretations": "Interpretaron secuencias numéricas no sumadas como 'etiquetas numéricas' identificadoras y demostraron razonamiento proporcional y fraccionario implícito, sentando la base de las bases de datos modernas (Harvard KDB, OKR y Open Quipu).",
+      "unverified_hypotheses": "Su análisis formal establece relaciones matemáticas internas pero no identifica por sí solo el referente histórico o lingüístico externo de cada cuerda."
+    },
+    {
+      "id": "C10-02",
+      "category_num": 10,
+      "category_title": "Investigadores científicos",
+      "title": "Gary Urton y colaboradores: trayectoria e investigaciones clave",
+      "license_status": "authorized",
+      "license_type": "Síntesis científica original con citación",
+      "verification_status": "Índice público",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores", "hipotesis_no_verificada"],
+      "authors": ["Gary Urton", "Carrie J. Brezine", "Alejandro Chu", "Manuel Medrano"],
+      "years": ["1998", "2002", "2003", "2005", "2014", "2015", "2017", "2018"],
+      "sources": [
+        "Urton (1998), Ethnohistory 45(3):409-438",
+        "Urton (2003), Signs of the Inka Khipu",
+        "Urton & Brezine (2005), Science 309:1065-1067",
+        "Urton (2014), Antiquity 88(339):205-221 (autor único)",
+        "Urton & Chu (2015), Latin American Antiquity 26(4):512-529",
+        "Urton (2017), Inka History in Knots",
+        "Medrano & Urton (2018), Ethnohistory 65(1):1-23"
+      ],
+      "dois_urls": [
+        "https://doi.org/10.2307/483319",
+        "https://doi.org/10.1126/science.1113426",
+        "https://doi.org/10.1017/S0003598X00050316",
+        "https://doi.org/10.7183/1045-6635.26.4.512",
+        "https://doi.org/10.1215/00141801-4260638"
+      ],
+      "keywords": ["Gary Urton", "investigaciones", "Harvard Khipu Database", "Puruchuco", "Incahuasi", "Valle del Santa", "Wari", "Signs of the Inka Khipu", "Brezine", "Chu", "Medrano"],
+      "observed_facts": "Gary Urton (Universidad de Harvard) cofundó en 2002 junto a Carrie J. Brezine el Harvard Khipu Database Project. Sus investigaciones clave incluyen: el archivo de 21 quipus de Puruchuco (con Brezine, Science 2005), la datación y estudio evolutivo de quipus Wari del Horizonte Medio (Antiquity 2014, como autor único), el archivo in situ de 34 quipus en qollqas de Incahuasi (con Alejandro Chu, Latin American Antiquity 2015) y el emparejamiento de 6 quipus del Valle del Santa con la revisita de 1670 (con Manuel Medrano, Ethnohistory 2018).",
+      "author_interpretations": "Propuso métodos etnohistóricos comparados (1998), contabilidad estatal en 3 niveles (2005), auditoría en almacenes (2015) y el vínculo entre códigos cromáticos y tributarios coloniales del Santa (2018).",
+      "unverified_hypotheses": "Sus propuestas más debatidas siguen pendientes de demostración definitiva: el modelo de código binario de 7 bits (Signs of the Inka Khipu, 2003), el posible topónimo de tres nudos en ocho en Puruchuco (2005) y un antecedente Wari en base 5 (2014)."
+    },
+    {
+      "id": "C10-03",
+      "category_num": 10,
+      "category_title": "Investigadores científicos",
+      "title": "Otros investigadores clave: Locke, Murra, Pereyra, Brezine, Clindaniel, Medrano, Hyland, Rojas, Milillo y Segura",
+      "license_status": "authorized",
+      "license_type": "Síntesis científica original y metadatos públicos autorizados",
+      "verification_status": "Directa / Índice público / Aportado por el usuario",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores"],
+      "authors": [
+        "Leslie Leland Locke", "John V. Murra", "Hugo Pereyra Sánchez", "Carrie J. Brezine",
+        "Jon Clindaniel", "Manuel Medrano", "Sabine Hyland", "Frank Salomon", "Galen Brokaw",
+        "Ashok Khosla", "Karen Thompson", "Alejo Rojas Leiva", "Lucrezia Milillo", "Juan J. Segura"
+      ],
+      "years": ["1912", "1983", "2004", "2006", "2015", "2017", "2019", "2023", "2024", "2025", "2026"],
+      "sources": [
+        "Brezine et al. (2024), Latin American Antiquity 35(4):1039-1044",
+        "Medrano & Khosla (2024/2025), Latin American Antiquity 36(2):497-516",
+        "Clindaniel (2019), PhD Thesis Harvard",
+        "Milillo et al. (2023), Heritage; Milillo (2026), St Andrews",
+        "Segura (2026), Universidad Andrés Bello"
+      ],
+      "dois_urls": [
+        "https://doi.org/10.1017/laq.2023.71",
+        "https://doi.org/10.1017/laq.2024.5",
+        "https://doi.org/10.3390/heritage6030124",
+        "https://doi.org/10.17630/sta/1508",
+        "https://doi.org/10.5281/zenodo.18395875"
+      ],
+      "keywords": ["investigadores", "Locke", "Murra", "Pereyra", "Brezine", "Clindaniel", "Medrano", "Hyland", "Salomon", "Brokaw", "Khosla", "Thompson", "Alejo Rojas", "Milillo", "Segura"],
+      "observed_facts": "El campo integra múltiples disciplinas: Locke (1912, base 10), Murra (1983, etnohistoria de la mit'a y Huánuco), Hugo Pereyra (Proyecto Quipu Perú, Pachacamac 2006), Carrie Brezine (Harvard KDB y primera autora de la nomenclatura KH#### 2024), Jon Clindaniel (signos no numéricos 2019 y dirección de OKR), Manuel Medrano (Santa 2018, transcripciones 2021 y ciencia de datos con Ashok Khosla 2024/2025), Sabine Hyland (Collata 2017, anomalías 2024, KH0631 2025), Frank Salomon (semasiografía 2004), Galen Brokaw (crítica semiótica), Alejo Rojas Leiva (PUCP, Huaycán de Cieneguilla 2016, curaduría Open Quipu 2026), Lucrezia Milillo (ciencia del patrimonio y colorantes 2023; tesis doctoral St Andrews 2026 bajo embargo) y Juan J. Segura (Universidad Andrés Bello, marco categórico computacional 2026).",
+      "author_interpretations": "El avance actual converge en combinar arqueología, etnohistoria, ciencia de datos reproducible y ciencia del patrimonio.",
+      "unverified_hypotheses": "No existe todavía una teoría unificada validada que explique integralmente todos los quipus no numéricos y narrativos."
+    },
+    {
+      "id": "C11-01",
+      "category_num": 11,
+      "category_title": "Descubrimientos comprobados",
+      "title": "Síntesis de resultados científicos observados con mayor consenso",
+      "license_status": "authorized",
+      "license_type": "Síntesis científica original con citación",
+      "verification_status": "Directa / Índice público",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores"],
+      "authors": ["Leslie Leland Locke", "Marcia Ascher", "Robert Ascher", "William J. Conklin", "Gary Urton", "Carrie J. Brezine", "Alejandro Chu", "Manuel Medrano", "John V. Murra", "Lucrezia Milillo", "Sabine Hyland"],
+      "years": ["1912", "1981", "1982", "1983", "2005", "2014", "2015", "2018", "2023", "2025"],
+      "sources": ["Consenso bibliográfico consolidado en Documento Maestro v1.1"],
+      "dois_urls": [
+        "https://doi.org/10.1126/science.1113426",
+        "https://doi.org/10.7183/1045-6635.26.4.512",
+        "https://doi.org/10.1215/00141801-4260638",
+        "https://doi.org/10.3390/heritage6030124",
+        "https://doi.org/10.1126/sciadv.adv1950"
+      ],
+      "keywords": ["descubrimientos comprobados", "consenso", "resultados observados", "evidencia", "resumen cientifico"],
+      "observed_facts": "Los resultados observados con respaldo sólido incluyen: (1) sistema posicional base 10 con nudos S, L (2–9), E (1) y cero por ausencia (Locke 1912); (2) sumas y sumas de sumas jerárquicas en >200 quipus (Ascher 1981, 1997); (3) quipus Wari con cuerdas envueltas en el Horizonte Medio (Conklin 1982; Urton 2014) y tintes orgánicos/hilos bicolores ocultos por desvanecimiento (Milillo et al. 2023); (4) correspondencias aritméticas entre los 21 quipus de Puruchuco (Urton & Brezine 2005) y 34 quipus in situ con pares concordantes en Incahuasi (Urton & Chu 2015); (5) concordancia entre 6 quipus del Valle del Santa y la revisita de 1670 (Medrano & Urton 2018); (6) regularidades de orden secuencial en 6 visitas coloniales (Murra 1983); y (7) datación ~1498 y firma isotópica no elitista en cabello de KH0631 (Hyland et al. 2025).",
+      "author_interpretations": "Estos resultados respaldan una administración estatal andina altamente estructurada, verificable matemáticamente y con continuidad colonial.",
+      "unverified_hypotheses": "Ninguno de estos hallazgos demuestra un desciframiento lingüístico o fonético general del quipu inca."
+    },
+    {
+      "id": "C12-01",
+      "category_num": 12,
+      "category_title": "Documentos históricos coloniales",
+      "title": "Visitas administrativas y crónicas coloniales que documentan lecturas de quipus",
+      "license_status": "authorized",
+      "license_type": "Fuentes coloniales de dominio público + Síntesis académica",
+      "verification_status": "Directa / Índice público",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores"],
+      "authors": ["John V. Murra", "Iñigo Ortiz de Zúñiga", "Garci Diez de San Miguel", "José de Acosta", "Felipe Guaman Poma de Ayala", "Bernabé Cobo", "Antonio de la Calancha", "Manuel Medrano"],
+      "years": ["1542", "1549", "1560", "1562", "1567", "1571", "1583", "1590", "1609", "1615", "1639", "1653", "1670", "1983", "2021"],
+      "sources": [
+        "Murra (1983), Revista Chungará Nº 10:77-94",
+        "Medrano (2021), Ethnohistory 68(2):311-341 y History & Anthropology 32(3):289-311"
+      ],
+      "dois_urls": [
+        "https://www.chungara.cl/Vols/1983/Vol10/La_mit%27a_al_Tawaitinsuyu.pdf",
+        "https://doi.org/10.1215/00141801-8801912",
+        "https://doi.org/10.1080/02757206.2020.1854749"
+      ],
+      "keywords": ["documentos coloniales", "visitas", "cronicas", "Vaca de Castro", "1542", "1549", "1562", "Diego Xagua", "Wanka", "Chucuito", "Lupaqa", "Canta", "Caraveli", "Chillon", "Tercer Concilio Limense", "Guaman Poma", "Garcilaso", "Acosta", "Cobo", "Calancha"],
+      "observed_facts": "Fuentes coloniales clave: (1) Declaración de los Quipucamayos a Vaca de Castro (1542); (2) Visita de los Chupaychu de Huánuco (1549) y Visita de Ortiz de Zúñiga / Diego Xagua (1562); (3) Visitas de Canta (1549, 1553) y Caravelí/Atico (1549); (4) Khipu/Memorial Wanka (1560–1561); (5) Visita de Chucuito / Lupaqa (1567); (6) Visita de Guancayo/Chillón (1571); (7) Tercer Concilio Limense (1582–1583, prohibición de quipus idolátricos y uso doctrinal para confesión); (8) Crónicas de Cieza de León, Polo de Ondegardo, Acosta (1590), Murúa, Garcilaso (1609), Guaman Poma (c. 1615), Calancha (1639) y Cobo (1653); y (9) Revisita del Valle del Santa (1670).",
+      "author_interpretations": "Murra (1983) y Medrano (2021) advierten que todas estas transcripciones reflejan la mediación de intérpretes y escribanos europeos, por lo que deben analizarse críticamente.",
+      "unverified_hypotheses": "Se desconoce cuánto del orden o contenido original de los quipus coloniales se perdió o reordenó al pasar al castellano."
+    },
+    {
+      "id": "C13-01",
+      "category_num": 13,
+      "category_title": "Quipu de Huánuco",
+      "title": "Modelo QU1001, visita de Huánuco 1549 y escala administrativa nominal (pachaka, waranqa, hunu)",
+      "license_status": "authorized",
+      "license_type": "Síntesis científica abierta (Murra 1983 acceso abierto + metadatos conceptuales públicos; archivos binarios oficiales del evento excluidos por restricción)",
+      "verification_status": "Directa",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores", "hipotesis_no_verificada"],
+      "authors": ["John V. Murra", "Alejo Rojas Leiva"],
+      "years": ["1549", "1562", "1982", "1983", "2026"],
+      "sources": [
+        "Murra (1983), Revista Chungará Nº 10:77-94 (fuente independiente autorizada)",
+        "World History Commons (trad. Murra 1982)",
+        "Metadatos conceptuales públicos del modelo QU1001 (archivos descargables restringidos hasta 30 nov 2026)"
+      ],
+      "dois_urls": [
+        "https://www.chungara.cl/Vols/1983/Vol10/La_mit%27a_al_Tawaitinsuyu.pdf",
+        "https://worldhistorycommons.org/report-general-inspection-chupaychu"
+      ],
+      "keywords": ["QU1001", "QU10001", "Huanuco", "1549", "Chupaycho", "pachaka", "waranqa", "hunu", "4000", "3880", "2000", "1880", "580", "700", "120", "diferencia", "asimetria", "mit'a", "Yacha", "Diego Xagua"],
+      "observed_facts": "En la organización decimal administrativa inca, una pachaka equivale nominalmente a 100 unidades tributarias/domésticas, una waranqa a 1,000 (10 pachakas) y un hunu a 10,000 (10 waranqas); son categorías nominales distintas de la población real (para aproximar a los Chupaychu a 4 waranqas = 4,000 hogares nominales en 1549, el Cusco incorporó 3 pachakas de los Yacha, y cada pachaka agrupaba poblados reales variables). El modelo QU1001 (antes QU10001) es una reconstrucción moderna de referencia propuesta por Alejo Rojas a partir de la visita de 1549 —sin código KH, con museum/provenance/image_url = NULL y okr_ids = []— compuesta por 26 cuerdas de nivel 1 y 2 subsidiarias (3.1=10 BL, 4.1=20 BL) en 7 grupos con espaciados ilustrativos (2, 4, 2, 3, 6, 2, NULL cm). Sus subtotales publicados son: Estatal (órdenes 1–2, 3–6, 25) = (800 + 700) + 500 = 2,000; Local (órdenes 7–12, 13–21, 26) = (800 + 580) + 500 = 1,880; total de bloques seleccionados = 3,880. Quedan fuera de ambos subtotales las subsidiarias 3.1 (10), 4.1 (20) y las cuerdas 22–24 (68, 40, 40 en QU1001 vs. 68, 80, 40 en el extracto de 1549).",
+      "author_interpretations": "La diferencia exacta de 120 entre los 4,000 teóricos (2,000 + 2,000) y los 3,880 registrados nace en el segundo subbloque local: las diapositivas rotulan 700, pero sus componentes listados (240 + 180 + 40 + 120) suman 580. Además, las 4 waranqas (2 a cada lado del Huallaga) son una división territorial que NO equivale a los bloques estatal vs. local. Murra (1983, p. 82) advierte no sumar mecánicamente las cifras y documenta omisiones reales de 1549 (santuario de Huanacauri, caminos y tubérculos) reveladas en 1562 por don Diego Xagua.",
+      "unverified_hypotheses": "No está demostrado que el quipu original de 1549 tuviera simetría exacta 2,000 + 2,000; la brecha de 120 puede deberse a asimetría administrativa real, omisión/reubicación del escribano colonial, categorías no aditivas o discrepancias de modelado moderno. No debe forzarse la ficha a cerrar en 4,000."
+    },
+    {
+      "id": "C14-01",
+      "category_num": 14,
+      "category_title": "Quipus de Puruchuco",
+      "title": "Archivo contable de 21 quipus en Puruchuco y debate sobre el topónimo",
+      "license_status": "authorized",
+      "license_type": "Síntesis científica original con citación",
+      "verification_status": "Índice público",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores", "hipotesis_no_verificada"],
+      "authors": ["Gary Urton", "Carrie J. Brezine"],
+      "years": ["2005"],
+      "sources": ["Urton & Brezine (2005), Science 309(5737):1065-1067"],
+      "dois_urls": ["https://doi.org/10.1126/science.1113426"],
+      "keywords": ["Puruchuco", "21 quipus", "Science", "2005", "tres niveles", "toponimo", "nudos en ocho", "Urton", "Brezine"],
+      "observed_facts": "El análisis computacional del archivo arqueológico de 21 quipus del centro administrativo de Puruchuco (Lima) detectó correspondencias aritméticas exactas entre conjuntos de cuerdas de distintos ejemplares.",
+      "author_interpretations": "Urton y Brezine interpretaron estos vínculos como evidencia de consolidación y transferencia de datos censales y tributarios a través de tres niveles jerárquicos de la administración estatal inca.",
+      "unverified_hypotheses": "La propuesta de que una secuencia inicial de tres nudos en ocho codifica el topónimo 'Puruchuco' carece de confirmación documental independiente y sigue debatida por arqueólogos y epigrafistas."
+    },
+    {
+      "id": "C15-01",
+      "category_num": 15,
+      "category_title": "Quipus de Incahuasi",
+      "title": "Archivo de 34 quipus in situ en las qollqas de Inkawasi",
+      "license_status": "authorized",
+      "license_type": "Síntesis científica original con citación",
+      "verification_status": "Índice público",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores"],
+      "authors": ["Gary Urton", "Alejandro Chu"],
+      "years": ["2015"],
+      "sources": ["Urton & Chu (2015), Latin American Antiquity 26(4):512-529"],
+      "dois_urls": ["https://doi.org/10.7183/1045-6635.26.4.512"],
+      "keywords": ["Incahuasi", "Inkawasi", "qollqas", "34 quipus", "almacenes", "Lunahuana", "Canete", "Urton", "Chu", "2015"],
+      "observed_facts": "Se excavaron 34 quipus in situ dentro de depósitos estatales (qollqas) en Inkawasi (valle de Lunahuaná, Cañete), incluyendo pares de quipus con cifras concordantes en asociación estratigráfica directa con productos almacenados.",
+      "author_interpretations": "Urton y Chu interpretaron estos pares como instrumentos de verificación cruzada, balance contable y control redistributivo en almacenes imperiales.",
+      "unverified_hypotheses": "Sus convenciones específicas de almacén costero no permiten asumir reglas idénticas para censos demográficos de otras regiones."
+    },
+    {
+      "id": "C16-01",
+      "category_num": 16,
+      "category_title": "Quipus del Valle del Santa",
+      "title": "Emparejamiento de 6 quipus bandeados del Valle del Santa con la revisita de 1670",
+      "license_status": "authorized",
+      "license_type": "Síntesis científica original con citación",
+      "verification_status": "Índice público",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores", "hipotesis_no_verificada"],
+      "authors": ["Manuel Medrano", "Gary Urton"],
+      "years": ["2018"],
+      "sources": ["Medrano & Urton (2018), Ethnohistory 65(1):1-23"],
+      "dois_urls": ["https://doi.org/10.1215/00141801-4260638"],
+      "keywords": ["Valle del Santa", "Santa Valley", "1670", "revisita", "132 tributarios", "6 pachacas", "Medrano", "Urton", "Ethnohistory"],
+      "observed_facts": "Se halló una correspondencia sistemática entre 6 quipus bandeados del Valle del Santa (Áncash) y una revisita colonial española de 1670 que enumera 132 tributarios agrupados en 6 pachacas.",
+      "author_interpretations": "Los autores vincularon agrupaciones cromáticas, nudos y anclajes con obligaciones tributarias individuales y subdivisiones de pachaca y mitad registradas en el censo de 1670.",
+      "unverified_hypotheses": "Dado que corresponde al período colonial medio (1670), el grado exacto de equivalencia con prácticas prehispánicas anteriores a 1532 no puede extrapolarse automáticamente."
+    },
+    {
+      "id": "C17-01",
+      "category_num": 17,
+      "category_title": "Quipus de Collata",
+      "title": "Epístolas patrimoniales de San Juan de Collata y debate sobre logosilabismo",
+      "license_status": "authorized",
+      "license_type": "Síntesis científica original con citación (sin fotos ni claves patrimoniales)",
+      "verification_status": "Índice público",
+      "epistemic_tags": ["resultado_observado", "hipotesis_no_verificada"],
+      "authors": ["Sabine Hyland"],
+      "years": ["2017"],
+      "sources": ["Hyland (2017), Current Anthropology 58(3):412-419"],
+      "dois_urls": ["https://doi.org/10.1086/691682"],
+      "keywords": ["Collata", "San Juan de Collata", "Sabine Hyland", "95 simbolos", "logosilabico", "fonetico", "epistolas", "1782", "ayllu"],
+      "observed_facts": "En dos quipus patrimoniales conservados por la comunidad de San Juan de Collata (Huarochirí, Lima), asociados por tradición oral a epístolas de la rebelión de 1782–1783, Sabine Hyland registró 95 combinaciones distintas de color, fibra animal, dirección de torsión y anclaje.",
+      "author_interpretations": "Hyland propuso que un repertorio de ~95 signos es compatible con sistemas de escritura logosilábicos capaces de codificar nombres de linajes (ayllus).",
+      "unverified_hypotheses": "Esta hipótesis sigue altamente debatida y NO está demostrada ni replicada de forma independiente debido al tamaño mínimo de la muestra (2 ejemplares), su fecha tardía (siglo XVIII) y la ausencia de publicación abierta completa de claves para revisión por pares."
+    },
+    {
+      "id": "C18-01",
+      "category_num": 18,
+      "category_title": "Yupana y matemática andina",
+      "title": "La yupana: fuentes coloniales, modelo decimal de Wassén y crítica a la hipótesis Fibonacci",
+      "license_status": "authorized",
+      "license_type": "Fuentes coloniales de dominio público + Síntesis científica original",
+      "verification_status": "Índice público",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores", "hipotesis_no_verificada"],
+      "authors": ["José de Acosta", "Felipe Guaman Poma de Ayala", "Henry Wassén", "Nicolino De Pasquale"],
+      "years": ["1590", "1615", "1931", "2001"],
+      "sources": [
+        "Acosta (1590), Historia natural y moral de las Indias",
+        "Guaman Poma (c. 1615), Primer nueva corónica y buen gobierno",
+        "Wassén (1931), The Ancient Peruvian Abacus",
+        "De Pasquale (2001)"
+      ],
+      "dois_urls": [],
+      "keywords": ["yupana", "abaco", "calculo", "granos de maiz", "Wassen", "De Pasquale", "Fibonacci", "base 40", "base 10", "Guaman Poma", "Acosta"],
+      "observed_facts": "José de Acosta (1590) describió cálculos con granos de maíz junto con quipus, y Guaman Poma (c. 1615) dibujó un tablero cuadriculado (yupana) junto a un khipukamayuq sosteniendo un quipu.",
+      "author_interpretations": "Henry Wassén (1931) modeló la yupana en base 10 (filas posicionales y multiplicadores 1, 5, 15, 30), planteando que operaba como instrumento de cálculo dinámico cuyo resultado se registraba en el quipu.",
+      "unverified_hypotheses": "No existe prueba arqueológica definitiva de una única regla operativa universal de la yupana; la propuesta de Nicolino De Pasquale (2001) basada en la sucesión de Fibonacci y base 40 es criticada por proyectar conceptos europeos modernos sin sustento etnohistórico."
+    },
+    {
+      "id": "C19-01",
+      "category_num": 19,
+      "category_title": "Hipótesis de desciframiento",
+      "title": "Mapa de hipótesis científicas de desciframiento todavía no demostradas",
+      "license_status": "authorized",
+      "license_type": "Síntesis científica original con citación",
+      "verification_status": "Directa / Índice público",
+      "epistemic_tags": ["interpretacion_autores", "hipotesis_no_verificada"],
+      "authors": ["Gary Urton", "Sabine Hyland", "Frank Salomon", "Galen Brokaw", "Jon Clindaniel", "Alejo Rojas Leiva", "Nicolino De Pasquale"],
+      "years": ["2001", "2003", "2004", "2005", "2014", "2017", "2019", "2026"],
+      "sources": [
+        "Urton (2003, 2005, 2014)",
+        "Salomon (2004)",
+        "Hyland (2017)",
+        "Clindaniel (2019)",
+        "Informe técnico de depuración (2026)"
+      ],
+      "dois_urls": [
+        "https://doi.org/10.1126/science.1113426",
+        "https://doi.org/10.1017/S0003598X00050316",
+        "https://doi.org/10.1086/691682"
+      ],
+      "keywords": ["hipotesis no demostradas", "hipotesis pendientes", "desciframiento", "escritura", "logosilabico", "binario", "semasiografico", "toponimo", "colores", "Wari base 5", "R/V", "simetria Huanuco"],
+      "observed_facts": "Hasta el 28 de noviembre de 2026 no existe ningún desciframiento lingüístico o fonético replicado del corpus incaico general.",
+      "author_interpretations": "El enfoque semasiográfico/estructural (Salomon 2004; Clindaniel 2019; Medrano & Khosla 2024/2025) estudia signos táctiles y relacionales sin asumir fonética.",
+      "unverified_hypotheses": "Principales hipótesis aún NO demostradas: (1) escritura logosilábica/fonética generalizada (Hyland 2017 en Collata); (2) código binario semántico de 7 bits en torsión/anclaje (Urton 2003, criticado por Brokaw); (3) significado semántico universal fijo de los colores; (4) lectura de tres nudos en ocho como topónimo 'Puruchuco' (Urton & Brezine 2005); (5) sistema Wari en base 5 y transición directa a base 10 (Urton 2014); (6) simetría exacta 2,000 + 2,000 en Huánuco 1549; (7) validación científica universal de la inversión de anclajes R↔V (Rojas 2026); y (8) lectura Fibonacci/base 40 de la yupana (De Pasquale 2001)."
+    },
+    {
+      "id": "C20-01",
+      "category_num": 20,
+      "category_title": "Bases de datos arqueológicas",
+      "title": "Repositorios abiertos de quipus: OKR, Open Quipu, KFG, Zenodo 10472429, Ascher y Harvard KDB",
+      "license_status": "authorized",
+      "license_type": "MIT (OKR, Open Quipu, KFG, Zenodo 10472429) + archivos académicos públicos",
+      "verification_status": "Directa / Índice público / Aportado por el usuario",
+      "epistemic_tags": ["resultado_observado"],
+      "authors": ["OKR Team", "Jon Clindaniel", "Carrie J. Brezine", "Alejo Rojas Leiva", "Ashok Khosla", "Manuel Medrano", "Juan J. Segura"],
+      "years": ["1978", "2002", "2024", "2025", "2026"],
+      "sources": [
+        "OKR v2.1.0 (2025), github.com/khipulab/open-khipu-repository, Zenodo 18025748",
+        "Open Quipu (2026), github.com/open-quipu/quipus (commit 00f56d77)",
+        "Khipu Field Guide (khipufieldguide.com) & Zenodo 10472429 (Medrano & Khosla 2024)",
+        "Ascher Databooks (Cornell) & Harvard KDB Archive (Wayback 2020)"
+      ],
+      "dois_urls": [
+        "https://github.com/khipulab/open-khipu-repository",
+        "https://doi.org/10.5281/zenodo.18025748",
+        "https://github.com/open-quipu/quipus",
+        "https://doi.org/10.5281/zenodo.10472429",
+        "https://www.khipufieldguide.com/databook/excel_khipus/",
+        "https://courses.cit.cornell.edu/quipu/"
+      ],
+      "keywords": ["bases de datos", "OKR", "Open Khipu Repository", "Open Quipu", "Small", "Medium", "Large", "Khipu Field Guide", "KFG", "Harvard", "HKDB", "619", "600", "650", "685", "702", "KH"],
+      "observed_facts": "Principales bases arqueológicas: (1) OKR v2.1.0 (MIT): khipu.db con 619 quipus y 54,403 cuerdas + suplemento AS1-AS9.db (9 fichas) = 628 fichas y 55,084 filas, con códigos neutrales KH#### (Brezine et al. 2024); (2) Open Quipu (MIT): SMALL (37,526 cuerdas N1), MEDIUM (600 unidades QU, 52,706 cuerdas: 583 con cuerdas + 17 solo documentales) y LARGE (Medium + 32 tablas originales, 702 códigos KH y 5 tablas de trazabilidad); (3) Khipu Field Guide y Zenodo 10472429 (MIT): 650 quipus en CSV/Excel/SQL (Medrano & Khosla 2024); (4) Corpus combinado HKDB/KFG analizado por Segura (2026): 685 quipus y 62,515 cuerdas; (5) Ascher Databooks (>200 quipus, Cornell) y Archivo Harvard KDB (2002–2020).",
+      "author_interpretations": "Las diferencias en número de ejemplares (600, 619, 628, 650, 685, 702) reflejan criterios curatoriales y unidades de registro distintas, no necesariamente errores.",
+      "unverified_hypotheses": "Los 702 identificadores KH del registro LARGE no equivalen necesariamente a 702 objetos físicos independientes."
+    },
+    {
+      "id": "C21-01",
+      "category_num": 21,
+      "category_title": "Métodos de investigación científica",
+      "title": "Protocolo metodológico: NULL distinto de cero, permutaciones internas, métodos computacionales y arqueometría",
+      "license_status": "authorized",
+      "license_type": "Síntesis científica original + Metodología abierta",
+      "verification_status": "Directa / Índice público / Aportado por el usuario",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores"],
+      "authors": ["Manuel Medrano", "Ashok Khosla", "Juan J. Segura", "Lucrezia Milillo", "Sabine Hyland"],
+      "years": ["2023", "2024", "2025", "2026"],
+      "sources": [
+        "Medrano & Khosla (2024/2025), Latin American Antiquity 36(2):497-516",
+        "Milillo et al. (2023), Heritage 6(3)",
+        "Segura (2026), Universidad Andrés Bello (metadatos)",
+        "Bases metodológicas abiertas (2026)"
+      ],
+      "dois_urls": [
+        "https://doi.org/10.1017/laq.2024.5",
+        "https://doi.org/10.3390/heritage6030124",
+        "https://doi.org/10.5281/zenodo.18395875"
+      ],
+      "keywords": ["metodos", "NULL", "permutaciones", "mezclas", "ciencia de datos", "teoria de categorias", "PCA", "sensibilidad", "MBI", "XRF", "HPLC", "isotopos", "radiocarbono"],
+      "observed_facts": "Principios obligatorios de rigor: separar ausencia de dato (NULL, omitted_knots, invalid_contribution, absent) de cero observado; conservar KH, orden original y jerarquía; leer group_spacing_cm una sola vez por grupo; distinguir medidas reales de ejemplos ilustrativos; no imputar vacíos ni forzar simetrías. Métodos arqueométricos demostrados: datación AMS (Urton 2014), isótopos estables C/N/S (Hyland et al. 2025) y análisis multimodal MBI + XRF/micro-XRF + HPLC–HRMS (Milillo et al. 2023).",
+      "author_interpretations": "En ciencia de datos aplicada a quipus se definen criterios antes de explorar, se reportan casos no evaluables y se evalúan patrones secuenciales mediante permutaciones internas conservando juntos los atributos de cada cuerda, junto con firmas estructurales, teoría de categorías, reconstrucción por restricciones, agrupamiento, PCA y análisis de sensibilidad (Segura 2026). Una similitud estadística sugiere compatibilidad estructural, nunca prueba traducción ni identidad funcional.",
+      "unverified_hypotheses": "No existe aún un protocolo único estandarizado que unifique datos físico-químicos (tintes/fibras) con el corpus completo de OKR."
+    },
+    {
+      "id": "C22-01",
+      "category_num": 22,
+      "category_title": "Estudios recientes de 2025 y 2026",
+      "title": "Avances de 2025–2026: Hyland et al. (2025), Medrano & Khosla (2025), Segura (2026) y Milillo (2026)",
+      "license_status": "authorized",
+      "license_type": "Metadatos públicos autorizados y síntesis con atribución (sin texto embargado ni código no verificado)",
+      "verification_status": "Índice público / Aportado por el usuario",
+      "epistemic_tags": ["resultado_observado", "interpretacion_autores"],
+      "authors": ["Sabine Hyland", "Manuel Medrano", "Ashok Khosla", "Juan J. Segura", "Lucrezia Milillo"],
+      "years": ["2025", "2026"],
+      "sources": [
+        "Hyland et al. (2025), Science Advances 11(33):eadv1950 (PMC12346260)",
+        "Medrano & Khosla (2024/2025), Latin American Antiquity 36(2):497-516 & Zenodo 10472429",
+        "Segura (28 ene 2026), Universidad Andrés Bello, Zenodo 18395875 (solo metadatos)",
+        "Milillo (29 jun 2026), University of St Andrews, DOI 10.17630/sta/1508 (solo metadatos públicos; texto embargado hasta 15 dic 2030)"
+      ],
+      "dois_urls": [
+        "https://doi.org/10.1126/sciadv.adv1950",
+        "https://doi.org/10.1017/laq.2024.5",
+        "https://doi.org/10.5281/zenodo.10472429",
+        "https://doi.org/10.5281/zenodo.18395875",
+        "https://doi.org/10.17630/sta/1508"
+      ],
+      "keywords": ["2025", "2026", "recientes", "Juan Segura", "teoria de categorias", "Lucrezia Milillo", "St Andrews", "Meaningful Matters", "Hyland", "Medrano", "Khosla"],
+      "observed_facts": "Cuatro hitos recientes verificados en metadatos hasta el 28 de noviembre de 2026: (1) Hyland et al. (2025, Science Advances): análisis isotópico C/N/S y datación ~1498 de KH0631; (2) Medrano & Khosla (2024/2025, Latin American Antiquity + Zenodo 10472429 MIT): ciencia de datos sobre 650 quipus; (3) Juan J. Segura (28 ene 2026, Universidad Andrés Bello, DOI 10.5281/zenodo.18395875): 'A Categorical Framework for Khipu Analysis', aplicando firmas estructurales, teoría de categorías, reconstrucción por restricciones, agrupamiento, PCA y análisis de sensibilidad sobre OKR (619 quipus, 54,403 cuerdas) y HKDB/KFG (685 quipus, 62,515 cuerdas); y (4) Lucrezia Milillo (29 jun 2026, University of St Andrews, DOI 10.17630/sta/1508): tesis doctoral 'Meaningful Matters in the Andean Khipu Technology' (CC BY-NC-ND 4.0, texto completo bajo embargo hasta 15 dic 2030).",
+      "author_interpretations": "La investigación 2025–2026 combina arqueometría (isótopos y tintes) con marcos matemáticos formales (teoría de categorías y diagnósticos reproducibles).",
+      "unverified_hypotheses": "Ni el código de Segura (pendiente revisión de LICENSE) ni el texto completo embargado de Milillo (hasta 2030) han sido verificados ni incorporados."
+    },
+    {
+      "id": "C23-01",
+      "category_num": 23,
+      "category_title": "Contradicciones y preguntas sin resolver",
+      "title": "Contradicciones documentadas, vacíos de datos y preguntas abiertas",
+      "license_status": "authorized",
+      "license_type": "Síntesis científica original con citación",
+      "verification_status": "Directa / Índice público",
+      "epistemic_tags": ["resultado_observado", "hipotesis_no_verificada"],
+      "authors": ["John V. Murra", "Lucrezia Milillo", "Informe técnico de depuración"],
+      "years": ["1983", "2023", "2026"],
+      "sources": [
+        "Murra (1983), Revista Chungará Nº 10",
+        "Milillo et al. (2023), Heritage 6(3)",
+        "Informe técnico de depuración (12 nov 2026)"
+      ],
+      "dois_urls": [
+        "https://www.chungara.cl/Vols/1983/Vol10/La_mit%27a_al_Tawaitinsuyu.pdf",
+        "https://doi.org/10.3390/heritage6030124"
+      ],
+      "keywords": ["contradicciones", "discrepancias", "datos faltantes", "preguntas sin resolver", "cargadores", "80", "40", "7942", "sesgo tafonomico", "desvanecimiento"],
+      "observed_facts": "Contradicciones documentadas: (1) En Huánuco, expectativa 4,000 vs. suma real 3,880 (-120); rótulo 700 donde 240+180+40+120=580; cargadores de tambo con 80 en 1549/presentación vs. 40 en QU1001; omisiones de 1549 frente a Xagua 1562; desfase entre escala nominal (pachaka=100, waranqa=1,000, hunu=10,000) y población real; (2) En curaduría digital (nov 2026), 65 diferencias de conteo y 68 de alias entre Zenodo y control manual, 223 unidades sin procedencia y diferencia histórica de 7,942 casos sin insumos originales; (3) Desvanecimiento químico que oculta hilos bicolores a simple vista (Milillo et al. 2023); (4) Contradicción de licencia en la descripción de Zenodo 18395875.",
+      "author_interpretations": "Mantener estas discrepancias explícitas sin forzarlas es esencial para evitar conclusiones espurias.",
+      "unverified_hypotheses": "Siguen abiertas: la naturaleza lingüística vs. semasiográfica del quipu inca, la función de quipus no numéricos y Wari, el significado semántico de colores, la frontera constructivo/informativo en R/V y S/Z, y la regla única de la yupana."
+    },
+    {
+      "id": "C24-01",
+      "category_num": 24,
+      "category_title": "Referencias bibliográficas",
+      "title": "Índice maestro de fuentes científicas autorizadas y DOIs verificados de ULTRÓN",
+      "license_status": "authorized",
+      "license_type": "Metadatos bibliográficos públicos",
+      "verification_status": "Directa / Índice público / Aportado por el usuario",
+      "epistemic_tags": ["resultado_observado"],
+      "authors": ["Equipo ULTRÓN — Compilación Bibliográfica v1.1"],
+      "years": ["1542", "1912", "1931", "1978", "1982", "1983", "1998", "2003", "2004", "2005", "2014", "2015", "2017", "2018", "2019", "2021", "2023", "2024", "2025", "2026"],
+      "sources": [
+        "Locke (1912, 1923)",
+        "Wassén (1931)",
+        "Ascher & Ascher (1978, 1981, 1997) — Cornell Databooks",
+        "Conklin (1982) — DOI 10.1111/j.1749-6632.1982.tb22944.x",
+        "Murra (1983) — Revista Chungará Nº 10:77-94",
+        "Urton (1998, 2003, 2014 autor único DOI 10.1017/S0003598X00050316, 2017)",
+        "Salomon (2004)",
+        "Urton & Brezine (2005) — Science DOI 10.1126/science.1113426",
+        "Pereyra Sánchez (2006)",
+        "Urton & Chu (2015) — Latin American Antiquity DOI 10.7183/1045-6635.26.4.512",
+        "Rojas Leiva (2015, 2016)",
+        "Hyland (2017) — Current Anthropology DOI 10.1086/691682",
+        "Medrano & Urton (2018) — Ethnohistory DOI 10.1215/00141801-4260638",
+        "Clindaniel (2019) — Harvard PhD",
+        "Medrano (2021) — DOI 10.1215/00141801-8801912 & 10.1080/02757206.2020.1854749",
+        "Hyland et al. (2021) — DOI 10.25222/larr.1032 & 10.1215/00182168-9051807",
+        "Milillo et al. (2023) — Heritage DOI 10.3390/heritage6030124",
+        "Brezine et al. (2024) — Latin American Antiquity DOI 10.1017/laq.2023.71",
+        "Hyland (2024) — DOI 10.32873/unl.dc.zea.1617",
+        "Medrano & Khosla (2024/2025) — DOI 10.1017/laq.2024.5 & Zenodo 10472429",
+        "OKR v2.1.0 (2025) — DOI 10.5281/zenodo.18025748",
+        "Hyland et al. (2025) — Science Advances DOI 10.1126/sciadv.adv1950 (PMC12346260)",
+        "Segura (2026) — DOI 10.5281/zenodo.18395875 (solo metadatos)",
+        "Milillo (2026) — DOI 10.17630/sta/1508 (solo metadatos)"
+      ],
+      "dois_urls": [
+        "https://doi.org/10.5281/zenodo.18025748",
+        "https://doi.org/10.5281/zenodo.10472429",
+        "https://doi.org/10.1126/science.1113426",
+        "https://doi.org/10.7183/1045-6635.26.4.512",
+        "https://doi.org/10.1215/00141801-4260638",
+        "https://doi.org/10.1086/691682",
+        "https://doi.org/10.1017/S0003598X00050316",
+        "https://doi.org/10.1017/laq.2023.71",
+        "https://doi.org/10.1017/laq.2024.5",
+        "https://doi.org/10.3390/heritage6030124",
+        "https://doi.org/10.1126/sciadv.adv1950"
+      ],
+      "keywords": ["fuentes", "referencias", "bibliografia", "citas", "DOI", "de donde sacas", "cuales son tus fuentes", "respaldo"],
+      "observed_facts": "Todas las respuestas científicas de ULTRÓN sobre quipus se sustentan exclusivamente en fuentes autorizadas y verificadas: bases abiertas bajo licencia MIT (OKR v2.1.0 Zenodo 18025748, Open Quipu commit 00f56d77, Khipu Field Guide y Zenodo 10472429 de Medrano & Khosla), fuentes históricas de dominio público (visitas coloniales y Locke 1912/1923), acceso abierto académico (John V. Murra 1983, Revista Chungará Nº 10; Milillo et al. 2023, Heritage) y síntesis bibliográficas con DOI de literatura revisada por pares (Ascher, Urton, Brezine, Chu, Medrano, Hyland, Clindaniel, Conklin, Salomon, Brokaw), además de metadatos públicos autorizados de Segura (2026) y Milillo (2026). Los materiales restringidos o embargados están excluidos del índice permanente.",
+      "author_interpretations": "Cada afirmación distingue explícitamente resultados observados, interpretaciones académicas e hipótesis no comprobadas.",
+      "unverified_hypotheses": "No se indexan ni presentan como verificados textos completos embargados, binarios restringidos del evento ni código sin licencia confirmada."
+    },
+    {
+      "id": "C25-01",
+      "category_num": 25,
+      "category_title": "Licencias y restricciones de uso",
+      "title": "Política permanente de licencias, separación de materiales autorizados y excluidos",
+      "license_status": "authorized",
+      "license_type": "Política documental interna del Proyecto ULTRÓN",
+      "verification_status": "Directa / Aportado por el usuario",
+      "epistemic_tags": ["resultado_observado"],
+      "authors": ["Equipo ULTRÓN — Gobernanza de Conocimiento v1.1"],
+      "years": ["2026"],
+      "sources": [
+        "OKR v2.1.0 (MIT)",
+        "Open Quipu (MIT)",
+        "Zenodo 10472429 (MIT)",
+        "Sección 8 de las Bases de la Hackatón Global del Quipu 2026"
+      ],
+      "dois_urls": [
+        "https://doi.org/10.5281/zenodo.18025748",
+        "https://doi.org/10.5281/zenodo.10472429"
+      ],
+      "keywords": ["licencias", "restricciones", "permisos", "MIT", "CC BY", "embargo", "excluidos", "autorizados", "copyright", "redistribucion"],
+      "observed_facts": "Están autorizados para uso permanente: OKR v2.1.0 (MIT), Open Quipu tablas/código (MIT), KFG y Zenodo 10472429 (MIT), fuentes coloniales y Locke 1912/1923 (dominio público), y síntesis científicas/metadatos públicos con cita. Están EXCLUIDOS del índice permanente de contenido: (1) archivos descargables oficiales de la Hackatón 2026 (restringidos hasta 30 nov 2026, sin redistribución sin permiso escrito); (2) código de Segura 2026 (Zenodo 18395875, licencias contradictorias en descripción hasta verificar LICENSE); (3) texto completo de la tesis de Milillo 2026 (DOI 10.17630/sta/1508, CC BY-NC-ND 4.0, embargada hasta 15 dic 2030); (4) reutilización comercial de Hyland et al. 2025 (PMC12346260, CC BY-NC); (5) textos íntegros y figuras bajo copyright editorial; y (6) fotografías de museos y comunidades patrimoniales.",
+      "author_interpretations": "Cuando se consulta por un material restringido, ULTRÓN verifica primero si existe una fuente independiente autorizada; de lo contrario, informa explícitamente la limitación sin recuperar ni fabricar contenido restringido.",
+      "unverified_hypotheses": "La eventual incorporación futura de materiales actualmente restringidos queda condicionada a permisos escritos o vencimiento de embargos."
+    }
+  ],
+  "restricted_materials": [
+    {
+      "id": "R-01",
+      "title": "Texto completo de tesis doctoral de Lucrezia Milillo (2026) — Meaningful Matters in the Andean Khipu Technology",
+      "license_status": "restricted",
+      "license": "CC BY-NC-ND 4.0 (embargo del texto completo hasta el 15 de diciembre de 2030)",
+      "doi_url": "https://doi.org/10.17630/sta/1508",
+      "source_url": "https://research-repository.st-andrews.ac.uk/handle/10023/33486",
+      "match_patterns": [
+        "tesis.*milillo", "milillo.*tesis", "meaningful matters", "10023/33486", "10\\.17630/sta/1508",
+        "texto completo.*milillo", "embargo.*milillo", "capitulo.*milillo"
+      ],
+      "independent_authorized_chunk_ids": ["C06-01", "C22-01"],
+      "restriction_message": "El texto completo de la tesis doctoral de Lucrezia Milillo ('Meaningful Matters in the Andean Khipu Technology', University of St Andrews, 29 de junio de 2026, DOI 10.17630/sta/1508) tiene licencia CC BY-NC-ND 4.0 y está bajo embargo hasta el 15 de diciembre de 2030, por lo que su contenido íntegro está excluido de mi biblioteca permanente. Solo puedo compartir sus metadatos públicos autorizados y la fuente independiente complementaria publicada por Milillo et al. (2023, Heritage, DOI 10.3390/heritage6030124) sobre tintes y colorantes de quipus Wari."
+    },
+    {
+      "id": "R-02",
+      "title": "Código fuente de Juan J. Segura (2026) — Zenodo 18395875",
+      "license_status": "restricted",
+      "license": "CC BY 4.0 declarada en ficha con opciones de licencia contradictorias en la descripción; archivo LICENSE no verificado",
+      "doi_url": "https://doi.org/10.5281/zenodo.18395875",
+      "source_url": "https://zenodo.org/records/18395875",
+      "match_patterns": [
+        "codigo.*segura", "código.*segura", "reutilizar.*segura", "script.*segura",
+        "18395875.*codigo", "18395875.*código", "license.*segura", "implementa.*segura"
+      ],
+      "independent_authorized_chunk_ids": ["C22-01", "C21-01"],
+      "restriction_message": "Aunque conozco los metadatos públicos del estudio de Juan J. Segura (Universidad Andrés Bello, 28 de enero de 2026, DOI 10.5281/zenodo.18395875), la descripción en Zenodo presenta opciones de licencia contradictorias respecto a la declaración CC BY 4.0. Por política estricta de licencias, el código fuente está excluido y no está autorizada su reutilización hasta verificar directamente su archivo LICENSE."
+    },
+    {
+      "id": "R-03",
+      "title": "Archivos descargables oficiales de la Hackatón Global del Quipu 2026 (presentation.pdf, guia-reconstruir-un-quipu.pdf, binarios QU1001)",
+      "license_status": "restricted",
+      "license": "Sección 8 de las bases: uso limitado hasta el 30 de noviembre de 2026; prohibida redistribución fuera del evento sin autorización escrita",
+      "doi_url": "https://hackatonquipu.com/bases",
+      "source_url": "https://hackatonquipu.com/recursos/huanuco/presentation.pdf",
+      "match_patterns": [
+        "presentation\\.pdf", "guia-reconstruir-un-quipu\\.pdf", "descargar.*huanuco",
+        "redistribuir.*dataset", "diapositivas.*alejo", "binario.*qu1001", "quipus\\.sqlite.*huanuco"
+      ],
+      "independent_authorized_chunk_ids": ["C13-01", "C25-01"],
+      "restriction_message": "Los archivos descargables oficiales de la Hackatón (como presentation.pdf, guia-reconstruir-un-quipu.pdf y los binarios oficiales de QU1001) tienen uso limitado hasta el 30 de noviembre de 2026 según la Sección 8 de las bases y no pueden almacenarse permanentemente ni redistribuirse sin autorización escrita. Como fuente independiente autorizada sobre el Quipu de Huánuco de 1549 puedo consultar el estudio de acceso abierto de John V. Murra (1983, Revista Chungará Nº 10, pp. 77–94)."
+    },
+    {
+      "id": "R-04",
+      "title": "Uso comercial o reproducción íntegra de Hyland et al. (2025, PMC12346260) y textos/fotos con copyright editorial o patrimonial",
+      "license_status": "restricted",
+      "license": "CC BY-NC (PMC12346260) / Copyright editorial / Derechos patrimoniales de museos y comunidades",
+      "doi_url": "https://doi.org/10.1126/sciadv.adv1950",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12346260/",
+      "match_patterns": [
+        "texto integro.*science", "texto completo.*current anthropology", "foto.*collata",
+        "fotograf[ií]a.*museo", "uso comercial.*pmc12346260", "uso comercial.*hyland",
+        "reproducir.*figuras.*science"
+      ],
+      "independent_authorized_chunk_ids": ["C01-02", "C17-01", "C25-01"],
+      "restriction_message": "Los textos íntegros y figuras de artículos con copyright editorial, las fotografías de museos y quipus comunales patrimoniales (como Collata o Rapaz) y el uso comercial del artículo PMC12346260 (CC BY-NC) están excluidos por restricciones de derechos de autor y patrimonio. Solo puedo ofrecer síntesis científicas originales con sus respectivas citas y DOIs."
+    }
+  ]
+}
